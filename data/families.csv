@@ -1,0 +1,14 @@
+family,name,category,target_type,route,items
+R-FSPO,Font Secondary Parts Occlusion,Reification,Rendered phrase,R2,105
+R-CCE,Composite Characters Easy,Reification,Chinese idiom (single fused glyph),R4,99
+R-CCH,Composite Characters Hard,Reification,Chinese idiom (single fused glyph),R4,39
+E-ACT,ASCII Code Transformation,Emergence,Animal category,R1,321
+E-BWSE,Black-White Spot Enhancement,Emergence,Animal category,R1,306
+E-CBS,Color Blindness Simulation,Emergence,"Digit, letter, word, or object",R4,117
+E-DSV,Different Shadow Variations,Emergence,Chinese idiom or English phrase,R2,200
+I-CCM,Composite Characters Mirrored,Invariance,Chinese phrase or English sentence,R2,214
+I-AP,Abstract Portraits,Invariance,Person identity,R4,328
+M-THW,Text Hiding Words,Multistability,English word,R3,394
+M-THP,Text Hiding Phrases,Multistability,English phrase,R3,114
+M-HAI,Hidden Animal Images,Multistability,Animal category,R3,576
+OA,Original Animals,Reference,Animal category,-,800

@@ -1,0 +1,14 @@
+respondent,type,form,interface_language,attention_correct,attention_total,included,open_correct,open_total,captcha_correct,captcha_total
+H01,human,B,zh,1,2,0,22,60,1,16
+H02,human,B,zh,2,2,1,48,60,12,16
+H03,human,B,zh,0,2,0,9,60,2,16
+H04,human,A,zh,2,2,1,53,60,13,16
+H05,human,A,zh,2,2,1,43,60,9,16
+H06,human,A,zh,2,2,1,39,60,11,16
+H07,human,B,fr,2,2,1,32,60,9,16
+Qwen-VL-Max,model,A,zh,2,2,0,15,60,2,16
+GPT-5.5,model,B,zh,2,2,1,11,60,2,16
+H08,human,A,en,2,2,1,34,60,10,16
+H09,human,A,en,2,2,1,30,60,10,16
+Qwen3.7-Plus,model,B,zh,2,2,1,18,60,4,16
+GLM-5V-Turbo,model,B,zh,2,2,1,17,60,4,16

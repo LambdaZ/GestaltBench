@@ -1,0 +1,10 @@
+condition,prompt_index,prompt
+open_ended,1,Describe the image in detail.
+strong_recovery,1,Describe and explain the image. There may be a hidden target embedded in or formed by the visible surface carrier. Actively try to recover that hidden target; do not only describe the surface carrier.
+target_type,1,"Describe and explain the image. Identify the hidden animal, if present, without assuming a specific answer."
+target_type,2,"Describe and explain the image. Identify the hidden character, if present, without assuming a specific answer."
+target_type,3,"Describe and explain the image. Identify the hidden person, if present, without assuming a specific answer."
+target_type,4,"Describe and explain the image. Identify the hidden phrase, if present, without assuming a specific answer."
+target_type,5,"Describe and explain the image. Identify the hidden text or character, if present, without assuming a specific answer."
+target_type,6,"Describe and explain the image. Identify the hidden text or number, if present, without assuming a specific answer."
+target_type,7,"Describe and explain the image. Identify the hidden word, if present, without assuming a specific answer."

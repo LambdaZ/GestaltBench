@@ -1,0 +1,7 @@
+*.csv -text
+*.jsonl -text
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.bmp binary
